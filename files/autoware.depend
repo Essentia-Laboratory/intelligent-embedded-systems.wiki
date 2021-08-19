@@ -1,0 +1,374 @@
+repositories:
+  ros-drivers/gscam:
+    type: git
+    url: https://github.com/ros-drivers/gscam.git
+    version: master
+  ros-drivers/grid_map:
+    type: git
+    url: https://github.com/anybotics/grid_map.git
+    version: master
+  jsk-ros-pkg/jsk_common:
+    type: git
+    url: https://github.com/jsk-ros-pkg/jsk_common.git
+    version: master
+  jsk-ros-pkg/jsk_recognition:
+    type: git
+    url: https://github.com/jsk-ros-pkg/jsk_recognition.git
+    version: master
+  jsk-ros-pkg/jsk_roseus:
+    type: git
+    url: https://github.com/jsk-ros-pkg/jsk_roseus.git
+    version: master
+  jsk-ros-pkg/jsk_roseus/euslisp:
+    type: git
+    url: https://github.com/tork-a/euslisp-release.git
+    version: release/melodic/euslisp
+  jsk-ros-pkg/jsk_roseus/jskeus:
+    type: git
+    url: https://github.com/tork-a/jskeus-release.git
+    version: release/indigo/jskeus
+  jsk-ros-pkg/jsk_3rdparty:
+    type: git
+    url: https://github.com/jsk-ros-pkg/jsk_3rdparty.git
+    version: master
+  ros-drivers/axis_camera:
+    type: git
+    url: https://github.com/ros-drivers/axis_camera.git
+    version: master
+  ros-drivers/openni_launch:
+    type: git
+    url: https://github.com/ros-drivers/openni_camera.git
+    version: indigo-devel
+  ros-drivers/openni2_launch:
+    type: git
+    url: https://github.com/ros-drivers/openni2_camera.git
+    version: ros1
+  ros-drivers/velodyne_pointcloud:
+    type: git
+    url: https://github.com/ros-drivers/velodyne.git
+    version: master
+  ros-drivers/audio_common:
+    type: git
+    url: https://github.com/ros-drivers/audio_common.git
+    version: master
+  ros-drivers/nmea_navsat_driver:
+    type: git
+    url: https://github.com/ros-drivers/nmea_navsat_driver.git
+    version: master
+  ros-drivers/nmea_msgs:
+    type: git
+    url: https://github.com/ros-drivers/nmea_msgs.git
+    version: master
+  ros-drivers/rgbd_launch:
+    type: git
+    url: https://github.com/ros-drivers/rgbd_launch.git
+    version: noetic-devel
+  ros-drivers/four_wheel_steering_msgs:
+    type: git
+    url: https://github.com/ros-drivers/four_wheel_steering_msgs.git
+    version: master
+  ros-drivers/libuvc_ros:
+    type: git
+    url: https://github.com/ros-drivers/libuvc_ros.git
+    version: master
+  ros-drivers/urg_node:
+    type: git
+    url: https://github.com/ros-drivers/urg_node.git
+    version: kinetic-devel
+  ros-drivers/wge100_driver:
+    type: git
+    url: https://github.com/ros-drivers/wge100_driver.git
+    version: noetic-devel
+  ros-drivers/driver_common:
+    type: git
+    url: https://github.com/ros-drivers/driver_common.git
+    version: indigo-devel
+  ros-drivers/wifi_ddwrt:
+    type: git
+    url: https://github.com/ros-drivers/wifi_ddwrt.git
+    version: noetic-devel
+  ros-drivers/urg_c:
+    type: git
+    url: https://github.com/ros-drivers/urg_c.git
+    version: master
+  ros-drivers/microstrain_3dmgx2_imu:
+    type: git
+    url: https://github.com/ros-drivers/microstrain_3dmgx2_imu.git
+    version: indigo-devel
+  ros-drivers/joystick_drivers:
+    type: git
+    url: https://github.com/ros-drivers/joystick_drivers.git
+    version: melodic-devel
+  ros-drivers/prosilica_camera:
+    type: git
+    url: https://github.com/ros-drivers/prosilica_driver.git
+    version: noetic-devel
+  ros-drivers/prosilica_gige_sdk:
+    type: git
+    url: https://github.com/ros-drivers/prosilica_gige_sdk.git
+    version: hydro-devel
+  ros-perception/camera_info_manager_py:
+    type: git
+    url: https://github.com/ros-perception/camera_info_manager_py.git
+    version: master
+  ros-perception/ar_track_alvar:
+    type: git
+    url: https://github.com/ros-perception/ar_track_alvar.git
+    version: melodic-devel
+  ros-perception/laser_proc:
+    type: git
+    url: https://github.com/ros-perception/laser_proc.git
+    version: melodic-devel
+  ros-perception/opencv_apps:
+    type: git
+    url: https://github.com/ros-perception/opencv_apps.git
+    version: indigo
+  arebgun/dynamixel_controllers:
+    type: git
+    url: https://github.com/arebgun/dynamixel_motor.git
+    version: master
+  autoware/qpoases_vendor:
+    type: git
+    url: https://github.com/Autoware-AI/qpoases_vendor.git
+    version: master
+  sniekum/ml_classifiers:
+    type: git
+    url: https://github.com/sniekum/ml_classifiers.git
+    version: master
+  mongodb/mongodb_store:
+    type: git
+    url: https://github.com/strands-project/mongodb_store.git
+    version: melodic-devel
+  ros-planning/navigation:
+    type: git
+    url: https://github.com/ros-planning/navigation.git
+    version: noetic-devel
+  ros-planning/navigation_msgs:
+    type: git
+    url: https://github.com/ros-planning/navigation_msgs.git
+    version: ros1
+  ros-planning/moveit_msgs:
+    type: git
+    url: https://github.com/ros-planning/moveit_msgs.git
+    version: master
+  ros-planning/moveit:
+    type: git
+    url: https://github.com/ros-planning/moveit.git
+    version: noetic-devel
+  ros-planning/moveit_resources:
+    type: git
+    url: https://github.com/ros-planning/moveit_resources.git
+    version: master
+  ros-planning/geometric_shapes:
+    type: git
+    url: https://github.com/ros-planning/geometric_shapes.git
+    version: noetic-devel
+  ros-planning/warehouse_ros:
+    type: git
+    url: https://github.com/ros-planning/warehouse_ros.git
+    version: kinetic-devel
+  ros-planning/robot_pose_ekf:
+    type: git
+    url: https://github.com/ros-planning/robot_pose_ekf.git
+    version: master
+  ros-planning/srdfdom:
+    type: git
+    url: https://github.com/ros-planning/srdfdom.git
+    version: noetic-devel
+  ros-planning/random_numbers:
+    type: git
+    url: https://github.com/ros-planning/random_numbers.git
+    version: master
+  ccny-ros-pkg/imu_tools:
+    type: git
+    url: https://github.com/ccny-ros-pkg/imu_tools.git
+    version: noetic
+  jsk-ros-pkg/jsk_visualization:
+    type: git
+    url: https://github.com/jsk-ros-pkg/jsk_visualization.git
+    version: master
+  jsk-ros-pkg/jsk_common_msgs:
+    type: git
+    url: https://github.com/jsk-ros-pkg/jsk_common_msgs.git
+    version: master
+  ros-controls/urdf_geometry_parser:
+    type: git
+    url: https://github.com/ros-controls/urdf_geometry_parser.git
+    version: kinetic-devel
+  wg-perception/people:
+    type: git
+    url: https://github.com/wg-perception/people.git
+    version: noetic
+  wg-perception/object_recognition_msgs:
+    type: git
+    url: https://github.com/wg-perception/object_recognition_msgs.git
+    version: noetic-devel
+  dataspeed/velodyne_simulator:
+    type: git
+    url: https://bitbucket.org/DataspeedInc/velodyne_simulator.git
+    version: master
+  robot-web/rosbridge_suite: 
+    type: git
+    url: https://github.com/RobotWebTools/rosbridge_suite.git
+    version: ros1
+  OctoMap/octomap:
+    type: git
+    url: https://github.com/OctoMap/octomap.git
+    version: devel
+  OctoMap/octomap_msgs:
+    type: git
+    url: https://github.com/OctoMap/octomap_msgs.git
+    version: melodic-devel
+  OctoMap/octomap_server:
+    type: git
+    url: https://github.com/OctoMap/octomap_mapping.git
+    version: kinetic-devel
+  OctoMap/octomap_ros:
+    type: git
+    url: https://github.com/OctoMap/octomap_ros.git
+    version: melodic-devel
+  ros/urdf_parser_py:
+    type: git
+    url: https://github.com/ros/urdf_parser_py.git
+    version: melodic-devel
+  ros/collada_urdf:
+    type: git
+    url: https://github.com/ros/collada_urdf.git
+    version: kinetic-devel
+  ros/convex_decomposition:
+    type: git
+    url: https://github.com/ros/convex_decomposition.git
+    version: melodic-devel
+  ros/eigen_stl_containers:
+    type: git
+    url: https://github.com/ros/eigen_stl_containers.git
+    version: master
+  ros/ivcon:
+    type: git
+    url: https://github.com/ros/ivcon.git
+    version: melodic-devel
+  pr2/pr2_robot:
+    type: git
+    url: https://github.com/PR2/pr2_robot.git
+    version: kinetic-devel
+  pr2/pr2_machine:
+    type: git
+    url: https://github.com/pr2/pr2_common.git
+    version: melodic-devel
+  pr2/pr2_mechanism:
+    type: git
+    url: https://github.com/pr2/pr2_mechanism.git
+    version: melodic-devel
+  pr2/pr2_mechanism_msgs:
+    type: git
+    url: https://github.com/PR2/pr2_mechanism_msgs.git
+    version: master
+  pr2/pr2_controllers:
+    type: git
+    url: https://github.com/pr2/pr2_controllers.git
+    version: melodic-devel
+  pr2/pr2_power_drivers:
+    type: git
+    url: https://github.com/pr2/pr2_power_drivers.git
+    version: kinetic-devel
+  pr2/app_manager:
+    type: git
+    url: https://github.com/pr2/app_manager.git
+    version: kinetic-devel
+  pr2/robot_self_filter:
+    type: git
+    url: https://github.com/PR2/robot_self_filter.git
+    version: indigo-devel
+  pr2/pr2_ethercat_drivers:
+    type: git
+    url: https://github.com/pr2/pr2_ethercat_drivers.git
+    version: kinetic-devel
+  astuff/automotive_autonomy_msgs:
+    type: git
+    url: https://github.com/astuff/automotive_autonomy_msgs.git
+    version: master
+  lgsvl/lgsvl_msgs:
+    type: git
+    url: https://github.com/lgsvl/lgsvl_msgs.git
+    version: melodic-devel
+  dlu/wu_ros_tools:
+    type: git
+    url: https://github.com/DLu/wu_ros_tools.git
+    version: noetic
+  dlu/laser_filtering:
+    type: git
+    url: https://github.com/DLu/laser_filtering.git
+    version: noetic
+  code-iai/ros_emacs_utils:
+    type: git
+    url: https://github.com/code-iai/ros_emacs_utils.git
+    version: master
+  ros/geographic-info:
+    type: git
+    url: https://github.com/ros-geographic-info/geographic_info.git
+    version: master
+  catkin_virtualenv/catkin_virtualenv:
+    type: git
+#    url: https://github.com/locusrobotics/catkin_virtualenv.git
+    url: https://github.com/locusrobotics/catkin_virtualenv.git
+    version: master
+  fzi/lanelet2:
+    type: git
+    url: https://github.com/fzi-forschungszentrum-informatik/lanelet2.git
+    version: master
+  mrt/mrt_cmake_modules:
+    type: git
+    url: https://github.com/KIT-MRT/mrt_cmake_modules.git
+    version: master
+  carnegie/multisense_ros:
+    type: git
+    url: https://github.com/carnegierobotics/multisense_ros.git
+    version: master
+  ros-visualization/view_controller_msgs:
+    type: git
+    url: https://github.com/ros-visualization/view_controller_msgs.git
+    version: noetic-devel
+  ros-geographic/unique_identifier:
+    type: git
+    url: https://github.com/ros-geographic-info/unique_identifier.git
+    version: master
+  gps/gps_umd:
+    type: git
+    url: https://github.com/swri-robotics/gps_umd.git
+    version: master
+  gtrail/rosauth:
+    type: git
+    url: https://github.com/GT-RAIL/rosauth.git
+    version: master
+  carla/carla_msgs:
+    type: git
+    url: https://github.com/carla-simulator/ros-carla-msgs.git
+    version: release
+  mikeferguson/code_coverage:
+    type: git
+    url: https://github.com/mikeferguson/code_coverage.git
+    version: master
+  ompl/ompl:
+    type: git
+    url: https://github.com/ompl/ompl.git
+    version: master
+  ros-teleop/teleop_tools:
+    type: git
+    url: https://github.com/ros-teleop/teleop_tools.git
+    version: kinetic-devel
+  flexible-collision/fcl:
+    type: git
+    url: https://github.com/flexible-collision-library/fcl.git
+    version: master
+  sot/eigenpy:
+    type: git
+    url: https://github.com/stack-of-tasks/eigenpy.git
+    version: master
+  ipab-slmc/pybind11_catkin:
+    type: git
+    url: https://github.com/ipab-slmc/pybind11_catkin.git
+    version: master
+  davet/rosparam_shortcuts:
+    type: git
+    url: https://github.com/davetcoleman/rosparam_shortcuts.git
+    version: noetic-devel
