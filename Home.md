@@ -1,4 +1,4 @@
 Welcome to the intelligent-embedded-systems wiki!
 
 [lecture] 
-- [autoware.depend](lecture/autoware.depend)
+- [autoware.depend](files/autoware.depend "autoware.depend")
