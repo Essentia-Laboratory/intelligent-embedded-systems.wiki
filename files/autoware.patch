@@ -74,9 +74,9 @@ diff -urN ros_autoware/src/autoware/common/autoware_build_flags/cmake/autoware_b
 -    if(NOT ${CUDA_VERSION} VERSION_LESS "10.0"
 -            AND NOT ${CUDA_VERSION} VERSION_EQUAL "10.0" )
 -      message(FATAL_ERROR "GPU support on Melodic requires CUDA<=10.0")
-+    if(NOT ${CUDA_VERSION} VERSION_LESS "11.1.243"
-+            AND NOT ${CUDA_VERSION} VERSION_EQUAL "11.1.243" )
-+      message(FATAL_ERROR "GPU support on Melodic requires CUDA<=11.1")
++    if(NOT ${CUDA_VERSION} VERSION_LESS "11.2.243"
++            AND NOT ${CUDA_VERSION} VERSION_EQUAL "11.2.243" )
++      message(FATAL_ERROR "GPU support on Melodic requires CUDA<=11.2")
      endif()
      if(${CUDA_VERSION} VERSION_GREATER "9.1"
            AND ${CMAKE_VERSION} VERSION_LESS "3.12.3")

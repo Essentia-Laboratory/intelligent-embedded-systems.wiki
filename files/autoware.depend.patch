@@ -1,16 +1,3 @@
-Only in src_build_success/OctoMap/octomap: bin
-Only in src_build_success/OctoMap/octomap: lib
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: .moc
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: .obj
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: .qmake.stash
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: Makefile
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: libQGLViewer.prl
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: libQGLViewer.so
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: libQGLViewer.so.2
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: libQGLViewer.so.2.6
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: libQGLViewer.so.2.6.3
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: ui_ImageInterface.h
-Only in src_build_success/OctoMap/octomap/octovis/src/extern/QGLViewer: ui_VRenderInterface.h
 diff -uri src/arebgun/dynamixel_controllers/dynamixel_driver/package.xml src_build_success/arebgun/dynamixel_controllers/dynamixel_driver/package.xml
 --- src/arebgun/dynamixel_controllers/dynamixel_driver/package.xml	2021-08-18 16:26:43.705032371 +0900
 +++ src_build_success/arebgun/dynamixel_controllers/dynamixel_driver/package.xml	2021-08-16 23:22:50.123176878 +0900
@@ -23,14 +10,6 @@ diff -uri src/arebgun/dynamixel_controllers/dynamixel_driver/package.xml src_bui
  
    <export>
  
-Only in src_build_success/carnegie/multisense_ros/multisense_lib: include
-Only in src_build_success/carnegie/multisense_ros/multisense_lib/sensor_api: .gitignore
-Only in src_build_success/carnegie/multisense_ros/multisense_lib/sensor_api: CMakeLists.txt
-Only in src_build_success/carnegie/multisense_ros/multisense_lib/sensor_api: LICENSE.TXT
-Only in src_build_success/carnegie/multisense_ros/multisense_lib/sensor_api: README.md
-Only in src_build_success/carnegie/multisense_ros/multisense_lib/sensor_api: VERSION.TXT
-Only in src_build_success/carnegie/multisense_ros/multisense_lib/sensor_api: docs
-Only in src_build_success/carnegie/multisense_ros/multisense_lib/sensor_api: source
 diff -uri src/carnegie/multisense_ros/multisense_ros/cfg/multisense.cfg src_build_success/carnegie/multisense_ros/multisense_ros/cfg/multisense.cfg
 --- src/carnegie/multisense_ros/multisense_ros/cfg/multisense.cfg	2021-08-18 16:27:02.413964709 +0900
 +++ src_build_success/carnegie/multisense_ros/multisense_ros/cfg/multisense.cfg	2021-08-16 21:07:13.420024225 +0900
@@ -313,34 +292,6 @@ diff -uri src/carnegie/multisense_ros/multisense_ros/src/reconfigure.cpp src_bui
          configureCamera(cfg, dyn);                              \
          configureBorderClip(dyn);                               \
          configurePtp(dyn);                                      \
-Only in src_build_success/catkin/python/catkin: __pycache__
-Only in src_build_success/code-iai/ros_emacs_utils/rosemacs: rosemacs-config.el
-Only in src_build_success/code-iai/ros_emacs_utils/slime_ros: sbclrc-ros
-Only in src_build_success/code-iai/ros_emacs_utils/slime_ros: slime-config.el
-Only in src_build_success/dynamic_reconfigure/src/dynamic_reconfigure: __pycache__
-Only in src_build_success/genpy/src/genpy: __pycache__
-Only in src_build_success/genpy/src/genpy: msg
-Only in src_build_success/geometry2: tf2_sensor_msgs
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: aq_f1c.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: aq_f3a.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: aq_huskey.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: aq_m4b.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: aq_mf1.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: aq_rb2.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: aq_rb3.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: aq_rm.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: aq_robo.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: aq_yukkuri.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: ar_f4.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: ar_m5.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: ar_mf2.phont
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/aques_talk/phont: ar_rm3.phont
-Only in src/jsk-ros-pkg/jsk_3rdparty/3rdparty: crlibm
-Only in src/jsk-ros-pkg/jsk_3rdparty/3rdparty: python_twitter
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/3rdparty/voice_text/src: voice_text.cpp
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/bayesian_belief_networks: lib
-Only in src_build_success/jsk-ros-pkg/jsk_3rdparty/bayesian_belief_networks: setup.py
-Only in src/jsk-ros-pkg/jsk_3rdparty: jsk_ros_patch
 diff -uri src/jsk-ros-pkg/jsk_common/jsk_tools/package.xml src_build_success/jsk-ros-pkg/jsk_common/jsk_tools/package.xml
 --- src/jsk-ros-pkg/jsk_common/jsk_tools/package.xml	2021-08-18 16:27:23.379006502 +0900
 +++ src_build_success/jsk-ros-pkg/jsk_common/jsk_tools/package.xml	2021-08-16 23:22:13.057519795 +0900
@@ -355,220 +306,6 @@ diff -uri src/jsk-ros-pkg/jsk_common/jsk_tools/package.xml src_build_success/jsk
    <exec_depend>python-slacker-cli</exec_depend>
    <exec_depend>python-tabulate-pip</exec_depend>
    <exec_depend condition="$ROS_PYTHON_VERSION == 2">python-texttable</exec_depend>
-Only in src/jsk-ros-pkg/jsk_common: parallel_util
-Only in src/jsk-ros-pkg/jsk_recognition: cr_calibration
-Only in src/jsk-ros-pkg/jsk_recognition: cr_capture
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_pcl_ros_utils/sample/data: bunny.pcd
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/launch: eusmodel_detection_elevator-panels-eng2.launch
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/launch: eusmodel_detection_elevator-panels-eng8.launch
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/node_scripts/deep_sort/deep_sort: .gitignore
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/node_scripts/deep_sort/deep_sort: LICENSE
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/node_scripts/deep_sort/deep_sort: README.md
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/node_scripts/deep_sort/deep_sort: application_util
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/node_scripts/deep_sort/deep_sort: deep_sort
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/node_scripts/deep_sort/deep_sort: deep_sort_app.py
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/node_scripts/deep_sort/deep_sort: evaluate_motchallenge.py
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/node_scripts/deep_sort/deep_sort: generate_videos.py
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/node_scripts/deep_sort/deep_sort: show_results.py
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/node_scripts/deep_sort/deep_sort: tools
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/sample: milktea-box.launch
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/sample: rimokon-pose.launch
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/slic: README.md
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/slic: dog.png
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/slic: dog_segmentation.png
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/slic: slic.cpp
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/slic: slic.h
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/slic: test_slic.cpp
-Only in src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception: template
-Only in src/jsk-ros-pkg/jsk_recognition: orbit_pantilt
-Only in src/jsk-ros-pkg/jsk_recognition: posedetectiondb
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp: Linux64
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp: include
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp: Makefile
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/c: makedate.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/comp: builtins.l.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/comp: comp.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/comp: comp.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/comp: trans.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/comp: trans.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: bodyrel.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: bodyrel.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: compose.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: compose.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: dda.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: dda.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: geobody.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: geobody.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: geoclasses.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: geoclasses.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: geopack.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: geopack.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: hid.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: hid.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: polygon.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: polygon.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: primt.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: primt.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: shadow.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: shadow.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: viewing.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: viewing.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: viewport.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: viewport.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: viewsurface.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/geo: viewsurface.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/image: pbmfile.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/image: pbmfile.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/image: piximage.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/image: piximage.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: array.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: array.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: common.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: common.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: constants.l.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: coordinates.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: coordinates.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: cyclic.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: cyclic.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: eusdebug.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: eusdebug.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: eusforeign.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: eusforeign.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: eushelp.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: eushelp.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: eusstart.l.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: extnum.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: extnum.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: hashtab.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: hashtab.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: history.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: history.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: loader.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: loader.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: mathtran.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: mathtran.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: object.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: object.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: packsym.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: packsym.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: par.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: par.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: pprint.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: pprint.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: process.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: process.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: readmacro.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: readmacro.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: stream.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: stream.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: string.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: string.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: toplevel.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: toplevel.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: tty.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/l: tty.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: eglforeign.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: eglforeign.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glconst.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glconst.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: gldecl.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: gldecl.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: gleus.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: gleus.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glforeign.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glforeign.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glprim.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glprim.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: gltexture.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: gltexture.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: gluconst.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: gluconst.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: gluforeign.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: gluforeign.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glutil.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glutil.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glview.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glview.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glxconst.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glxconst.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glxforeign.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: glxforeign.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: toiv.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/opengl/src: toiv.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xapplwin.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xapplwin.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xcanvas.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xcanvas.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xcolor.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xcolor.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xdecl.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xdecl.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xeus.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xeus.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xevent.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xevent.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xgraphics.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xgraphics.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xitem.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xitem.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xmenu.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xmenu.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xpanel.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xpanel.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xscroll.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xscroll.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xtext.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xtext.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xtop.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/lisp/xwindow: Xtop.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus/PQP: Linux64
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: defun.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtbvh.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtbvh.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtcollada.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtcollada.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtdyna.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtdyna.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtgeo.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtgeo.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtgl.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtgl.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtglrgb.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtglrgb.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtgraph.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtgraph.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtimage.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtimage.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtmath.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtmath.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtmodel.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtmodel.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtpointcloud.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtpointcloud.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtrobot.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtrobot.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtscene.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtscene.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtsensor.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtsensor.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtutil.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtutil.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtviewer.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtviewer.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtx.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: irtx.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: png.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: png.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: pqp.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: pqp.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: test.c
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/irteus: test.o
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/roseus/bin: roseus
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/roseus: defun.h
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/roseus/euslisp: eustf.so
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/roseus/euslisp: roseus.so
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/roseus/euslisp: roseus_c_util.so
-Only in src_build_success/jsk-ros-pkg/jsk_roseus/roseus/test: simple_execute_ref_server
 diff -uri src/jsk-ros-pkg/jsk_roseus/roseus_tutorials/package.xml src_build_success/jsk-ros-pkg/jsk_roseus/roseus_tutorials/package.xml
 --- src/jsk-ros-pkg/jsk_roseus/roseus_tutorials/package.xml	2021-08-18 16:26:51.525422401 +0900
 +++ src_build_success/jsk-ros-pkg/jsk_roseus/roseus_tutorials/package.xml	2021-08-16 23:20:29.088876636 +0900
@@ -581,9 +318,6 @@ diff -uri src/jsk-ros-pkg/jsk_roseus/roseus_tutorials/package.xml src_build_succ
    <run_depend>ar_track_alvar</run_depend>
    <run_depend>opencv_apps</run_depend>
    <!-- <run_depend>saliency_tracking<run_depend> -->
-Only in src_build_success/jsk-ros-pkg/jsk_visualization/jsk_interactive_markers/jsk_interactive_marker/config: robot_actions_sample.rviz
-Only in src_build_success/jsk-ros-pkg/jsk_visualization/jsk_interactive_markers/jsk_interactive_marker/launch: atlas_joint_marker.rviz
-Only in src_build_success/jsk-ros-pkg/jsk_visualization/jsk_interactive_markers/jsk_interactive_marker/launch: interactive_marker.rviz
 diff -uri src/mongodb/mongodb_store/mongodb_store/package.xml src_build_success/mongodb/mongodb_store/mongodb_store/package.xml
 --- src/mongodb/mongodb_store/mongodb_store/package.xml	2021-08-18 16:26:47.509222157 +0900
 +++ src_build_success/mongodb/mongodb_store/mongodb_store/package.xml	2021-08-16 23:24:11.010795895 +0900
@@ -605,10 +339,6 @@ diff -uri src/mongodb/mongodb_store/mongodb_store/package.xml src_build_success/
    <run_depend>python-pymongo</run_depend>
    <run_depend>mongodb</run_depend>
    <run_depend>mongodb_store_msgs</run_depend>
-Only in src: navigation_msgs
-Only in src_build_success/ompl/ompl: .registered
-Only in src_build_success/ompl/ompl/py-bindings/ompl/util: libompl.so
-Only in src_build_success/perception_pcl/pcl_ros/cfg: __pycache__
 diff -uri src/pr2/pr2_ethercat_drivers/ethercat_hardware/CMakeLists.txt src_build_success/pr2/pr2_ethercat_drivers/ethercat_hardware/CMakeLists.txt
 --- src/pr2/pr2_ethercat_drivers/ethercat_hardware/CMakeLists.txt	2021-08-18 16:26:46.545174072 +0900
 +++ src_build_success/pr2/pr2_ethercat_drivers/ethercat_hardware/CMakeLists.txt	2021-08-17 00:34:00.610212164 +0900
@@ -630,23 +360,6 @@ diff -uri src/pr2/pr2_ethercat_drivers/ethercat_hardware/CMakeLists.txt src_buil
      CATKIN_DEPENDS pr2_msgs pr2_hardware_interface roscpp realtime_tools diagnostic_msgs diagnostic_updater pluginlib message_runtime
      INCLUDE_DIRS include
      LIBRARIES ethercat_hardware
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/base_v0: convex
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/base_v0: iv
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/forearm_v0: convex
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/forearm_v0: iv
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/gripper_v0: convex
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/gripper_v0: iv
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/head_v0: convex
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/head_v0: iv
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/shoulder_v0: convex
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/shoulder_v0: iv
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/tilting_laser_v0: convex
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/tilting_laser_v0: iv
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/torso_v0: convex
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/torso_v0: iv
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/upper_arm_v0: convex
-Only in src_build_success/pr2/pr2_machine/pr2_description/meshes/upper_arm_v0: iv
-Only in src_build_success/pr2/pr2_robot/pr2_camera_synchronizer/src/pr2_camera_synchronizer: __pycache__
 diff -uri src/pr2/pr2_robot/pr2_ethercat/CMakeLists.txt src_build_success/pr2/pr2_robot/pr2_ethercat/CMakeLists.txt
 --- src/pr2/pr2_robot/pr2_ethercat/CMakeLists.txt	2021-08-18 16:26:46.889191233 +0900
 +++ src_build_success/pr2/pr2_robot/pr2_ethercat/CMakeLists.txt	2021-08-17 16:30:22.651562360 +0900
@@ -667,7 +380,6 @@ diff -uri src/pr2/pr2_robot/pr2_ethercat/CMakeLists.txt src_build_success/pr2/pr
  add_dependencies(pr2_ethercat ${catkin_EXPORTED_TARGETS})
  pr2_enable_rpath(pr2_ethercat)
  
-Only in src_build_success/ros/collada_urdf: collada_dom
 diff -uri src/ros/collada_urdf/collada_parser/package.xml src_build_success/ros/collada_urdf/collada_parser/package.xml
 --- src/ros/collada_urdf/collada_parser/package.xml	2021-08-18 16:26:53.681529856 +0900
 +++ src_build_success/ros/collada_urdf/collada_parser/package.xml	2021-08-16 23:14:10.136041025 +0900
@@ -709,700 +421,6 @@ diff -uri src/ros/collada_urdf/collada_urdf/package.xml src_build_success/ros/co
    <exec_depend>collada_parser</exec_depend>
    <exec_depend>geometric_shapes</exec_depend>
    <exec_depend>liburdfdom-dev</exec_depend>
-diff -uri src/ros/mk/CHANGELOG.rst src_build_success/ros/mk/CHANGELOG.rst
---- src/ros/mk/CHANGELOG.rst	2020-09-29 06:28:32.000000000 +0900
-+++ src_build_success/ros/mk/CHANGELOG.rst	2021-07-22 11:05:58.000000000 +0900
-@@ -2,6 +2,11 @@
- Changelog for package mk
- ^^^^^^^^^^^^^^^^^^^^^^^^
- 
-+1.15.8 (2021-07-21)
-+-------------------
-+* Update maintainers (`#272 <https://github.com/ros/ros/issues/272>`_)
-+* Contributors: Jacob Perron
-+
- 1.15.7 (2020-09-28)
- -------------------
- 
-diff -uri src/ros/mk/package.xml src_build_success/ros/mk/package.xml
---- src/ros/mk/package.xml	2020-09-29 06:28:32.000000000 +0900
-+++ src_build_success/ros/mk/package.xml	2021-07-22 11:05:58.000000000 +0900
-@@ -1,17 +1,20 @@
- <package>
-   <name>mk</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>
-     A collection of .mk include files for building ROS architectural elements.
-     Most package authors should use cmake .mk, which calls CMake for the build of the package.
-     The other files in this package are intended for use in exotic situations that mostly arise when importing 3rdparty code.
-   </description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url>http://www.ros.org/wiki/ROS</url>
--  <author>Morgan Quigley</author>
-+
-   <author>Brian Gerkey</author>
-+  <author>Morgan Quigley</author>
-+  <author email="dthomas@openrobotics.org">Dirk Thomas</author>
- 
-   <buildtool_depend version_gte="0.5.69">catkin</buildtool_depend>
- 
-diff -uri src/ros/ros/package.xml src_build_success/ros/ros/package.xml
---- src/ros/ros/package.xml	2020-09-29 06:28:42.000000000 +0900
-+++ src_build_success/ros/ros/package.xml	2021-07-22 11:06:02.000000000 +0900
-@@ -1,8 +1,9 @@
- <package>
-   <name>ros</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>ROS packaging system</description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url type="website">http://www.ros.org/wiki/ROS</url>
-@@ -16,6 +17,7 @@
-   <author>Brian Gerkey</author>
-   <author>Jeremy Leibs</author>
-   <author>Morgan Quigley</author>
-+  <author email="dthomas@openrobotics.org">Dirk Thomas</author>
-   <author>Rob Wheeler</author>
- 
-   <buildtool_depend>catkin</buildtool_depend>
-diff -uri src/ros/rosbash/CHANGELOG.rst src_build_success/ros/rosbash/CHANGELOG.rst
---- src/ros/rosbash/CHANGELOG.rst	2020-09-29 06:28:52.000000000 +0900
-+++ src_build_success/ros/rosbash/CHANGELOG.rst	2021-07-22 11:06:06.000000000 +0900
-@@ -2,6 +2,12 @@
- Changelog for package rosbash
- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
- 
-+1.15.8 (2021-07-21)
-+-------------------
-+* Fix variable name (from $arg to $argv) in rosfish (`#279 <https://github.com/ros/ros/issues/279>`_)
-+* Update maintainers (`#272 <https://github.com/ros/ros/issues/272>`_)
-+* Contributors: Jacob Perron, Yuma Hiramatsu
-+
- 1.15.7 (2020-09-28)
- -------------------
- * add trailing := to roslaunch args:=value completion (`#259 <https://github.com/ros/ros/issues/259>`_)
-diff -uri src/ros/rosbash/package.xml src_build_success/ros/rosbash/package.xml
---- src/ros/rosbash/package.xml	2020-09-29 06:28:52.000000000 +0900
-+++ src_build_success/ros/rosbash/package.xml	2021-07-22 11:06:06.000000000 +0900
-@@ -1,15 +1,18 @@
- <package>
-   <name>rosbash</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>
-     Assorted shell commands for using ros with bash.
-   </description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url>http://www.ros.org/wiki/rosbash</url>
-+
-   <author>Jeremy Leibs</author>
-   <author>Thibault Kruse</author>
-+  <author email="dthomas@openrobotics.org">Dirk Thomas</author>
- 
-   <buildtool_depend version_gte="0.7.15">catkin</buildtool_depend>
- 
-diff -uri src/ros/rosbash/rosfish src_build_success/ros/rosbash/rosfish
---- src/ros/rosbash/rosfish	2020-09-29 06:28:52.000000000 +0900
-+++ src_build_success/ros/rosbash/rosfish	2021-07-22 11:06:06.000000000 +0900
-@@ -22,7 +22,7 @@
-         # BSD find needs -E for extended regexp
-         find -E $argv
-     else
--        find $arg
-+        find $argv
-     end
- end
- 
-diff -uri src/ros/rosboost_cfg/CHANGELOG.rst src_build_success/ros/rosboost_cfg/CHANGELOG.rst
---- src/ros/rosboost_cfg/CHANGELOG.rst	2020-09-29 06:29:02.000000000 +0900
-+++ src_build_success/ros/rosboost_cfg/CHANGELOG.rst	2021-07-22 11:06:09.000000000 +0900
-@@ -2,6 +2,11 @@
- Changelog for package rosboost_cfg
- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
- 
-+1.15.8 (2021-07-21)
-+-------------------
-+* Update maintainers (`#272 <https://github.com/ros/ros/issues/272>`_)
-+* Contributors: Jacob Perron
-+
- 1.15.7 (2020-09-28)
- -------------------
- 
-diff -uri src/ros/rosboost_cfg/package.xml src_build_success/ros/rosboost_cfg/package.xml
---- src/ros/rosboost_cfg/package.xml	2020-09-29 06:29:02.000000000 +0900
-+++ src_build_success/ros/rosboost_cfg/package.xml	2021-07-22 11:06:09.000000000 +0900
-@@ -4,15 +4,18 @@
-   schematypens="http://www.w3.org/2001/XMLSchema"?>
- <package format="3">
-   <name>rosboost_cfg</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>
-     Contains scripts used by the rosboost-cfg tool for determining cflags/lflags/etc. of boost on your system
-   </description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url>http://ros.org/wiki/rosboost_cfg</url>
-+
-   <author>Josh Faust</author>
-+  <author email="dthomas@openrobotics.org">Dirk Thomas</author>
- 
-   <buildtool_depend>catkin</buildtool_depend>
-   <buildtool_depend condition="$ROS_PYTHON_VERSION == 2">python-setuptools</buildtool_depend>
-diff -uri src/ros/rosbuild/CHANGELOG.rst src_build_success/ros/rosbuild/CHANGELOG.rst
---- src/ros/rosbuild/CHANGELOG.rst	2020-09-29 06:28:36.000000000 +0900
-+++ src_build_success/ros/rosbuild/CHANGELOG.rst	2021-07-22 11:06:01.000000000 +0900
-@@ -2,6 +2,12 @@
- Changelog for package rosbuild
- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
- 
-+1.15.8 (2021-07-21)
-+-------------------
-+* Fix spelling (`#277 <https://github.com/ros/ros/issues/277>`_)
-+* Update maintainers (`#272 <https://github.com/ros/ros/issues/272>`_)
-+* Contributors: Jacob Perron, freddii
-+
- 1.15.7 (2020-09-28)
- -------------------
- 
-diff -uri src/ros/rosbuild/core/rosbuild/private.cmake src_build_success/ros/rosbuild/core/rosbuild/private.cmake
---- src/ros/rosbuild/core/rosbuild/private.cmake	2020-09-29 06:28:36.000000000 +0900
-+++ src_build_success/ros/rosbuild/core/rosbuild/private.cmake	2021-07-22 11:06:01.000000000 +0900
-@@ -319,7 +319,7 @@
-     # libs, even though it's necessary on 64-bit machines for linking this
-     # lib against shared libs downstream. The only exception is mingw gcc
-     # which doesn't specifically need to worry about building
--    # position independant libs.
-+    # position independent libs.
-     if(NOT MINGW)
-         rosbuild_add_compile_flags(${lib} -fPIC)
-     endif()
-diff -uri src/ros/rosbuild/core/rosbuild/public.cmake src_build_success/ros/rosbuild/core/rosbuild/public.cmake
---- src/ros/rosbuild/core/rosbuild/public.cmake	2020-09-29 06:28:36.000000000 +0900
-+++ src_build_success/ros/rosbuild/core/rosbuild/public.cmake	2021-07-22 11:06:01.000000000 +0900
-@@ -8,7 +8,7 @@
- # Used to check if a function exists
- include(CheckFunctionExists)
- 
--# look up python interpreter, store in ${PYTHON_EXECUTABLE}, #3763 BSD supprot
-+# look up python interpreter, store in ${PYTHON_EXECUTABLE}, #3763 BSD support
- find_package(PythonInterp)
- 
- # Find a ros package.
-@@ -750,7 +750,7 @@
-   endforeach(_srv)
- endmacro(rosbuild_get_srvs)
- 
--# Compute msg/srv depenendency list, with simple caching
-+# Compute msg/srv dependency list, with simple caching
- macro(rosbuild_gendeps _pkg _msgfile)
-   # Did we already compute it?
-   if(NOT ${_pkg}_${_msgfile}_GENDEPS_COMPUTED)
-diff -uri src/ros/rosbuild/package.xml src_build_success/ros/rosbuild/package.xml
---- src/ros/rosbuild/package.xml	2020-09-29 06:28:36.000000000 +0900
-+++ src_build_success/ros/rosbuild/package.xml	2021-07-22 11:06:01.000000000 +0900
-@@ -1,16 +1,19 @@
- <package>
-   <name>rosbuild</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>
-     rosbuild contains scripts for managing the CMake-based build system for ROS.
-   </description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url>http://ros.org/wiki/rosbuild</url>
-+
-   <author>Brian Gerkey</author>
-   <author>Troy Straszheim</author>
-   <author>Morgan Quigley</author>
-+  <author email="dthomas@openrobotics.org">Dirk Thomas</author>
- 
-   <buildtool_depend version_gte="0.5.78">catkin</buildtool_depend>
- 
-diff -uri src/ros/rosclean/CHANGELOG.rst src_build_success/ros/rosclean/CHANGELOG.rst
---- src/ros/rosclean/CHANGELOG.rst	2020-09-29 06:28:49.000000000 +0900
-+++ src_build_success/ros/rosclean/CHANGELOG.rst	2021-07-22 11:06:04.000000000 +0900
-@@ -2,6 +2,11 @@
- Changelog for package rosclean
- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
- 
-+1.15.8 (2021-07-21)
-+-------------------
-+* Update maintainers (`#272 <https://github.com/ros/ros/issues/272>`_)
-+* Contributors: Jacob Perron
-+
- 1.15.7 (2020-09-28)
- -------------------
- 
-diff -uri src/ros/rosclean/package.xml src_build_success/ros/rosclean/package.xml
---- src/ros/rosclean/package.xml	2020-09-29 06:28:49.000000000 +0900
-+++ src_build_success/ros/rosclean/package.xml	2021-07-22 11:06:04.000000000 +0900
-@@ -4,17 +4,20 @@
-   schematypens="http://www.w3.org/2001/XMLSchema"?>
- <package format="3">
-   <name>rosclean</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>
-     rosclean: cleanup filesystem resources (e.g. log files).
-   </description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url type="website">http://wiki.ros.org/rosclean</url>
-   <url type="bugtracker">https://github.com/ros/ros/issues</url>
-   <url type="repository">https://github.com/ros/ros</url>
-+
-   <author>Ken Conley</author>
-+  <author email="dthomas@openrobotics.org">Dirk Thomas</author>
- 
-   <buildtool_depend version_gte="0.5.68">catkin</buildtool_depend>
-   <buildtool_depend condition="$ROS_PYTHON_VERSION == 2">python-setuptools</buildtool_depend>
-diff -uri src/ros/roscreate/CHANGELOG.rst src_build_success/ros/roscreate/CHANGELOG.rst
---- src/ros/roscreate/CHANGELOG.rst	2020-09-29 06:28:58.000000000 +0900
-+++ src_build_success/ros/roscreate/CHANGELOG.rst	2021-07-22 11:06:08.000000000 +0900
-@@ -2,6 +2,11 @@
- Changelog for package roscreate
- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
- 
-+1.15.8 (2021-07-21)
-+-------------------
-+* Update maintainers (`#272 <https://github.com/ros/ros/issues/272>`_)
-+* Contributors: Jacob Perron
-+
- 1.15.7 (2020-09-28)
- -------------------
- 
-diff -uri src/ros/roscreate/package.xml src_build_success/ros/roscreate/package.xml
---- src/ros/roscreate/package.xml	2020-09-29 06:28:58.000000000 +0900
-+++ src_build_success/ros/roscreate/package.xml	2021-07-22 11:06:08.000000000 +0900
-@@ -4,13 +4,14 @@
-   schematypens="http://www.w3.org/2001/XMLSchema"?>
- <package format="3">
-   <name>roscreate</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>
-      roscreate contains a tool that assists in the creation of ROS filesystem resources.
-      It provides: <tt>roscreate-pkg</tt>, which creates a new package directory,
-      including the appropriate build and manifest files.
-   </description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url type="website">http://wiki.ros.org/roscreate</url>
-@@ -18,6 +19,7 @@
-   <url type="repository">https://github.com/ros/ros</url>
- 
-   <author email="kwc@willowgarage.com">Ken Conley</author>
-+  <author email="dthomas@osrfoundation.org">Dirk Thomas</author>
- 
-   <buildtool_depend version_gte="0.5.68">catkin</buildtool_depend>
-   <buildtool_depend condition="$ROS_PYTHON_VERSION == 2">python-setuptools</buildtool_depend>
-diff -uri src/ros/roslang/CHANGELOG.rst src_build_success/ros/roslang/CHANGELOG.rst
---- src/ros/roslang/CHANGELOG.rst	2020-09-29 06:28:39.000000000 +0900
-+++ src_build_success/ros/roslang/CHANGELOG.rst	2021-07-22 11:05:57.000000000 +0900
-@@ -2,6 +2,11 @@
- Changelog for package roslang
- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
- 
-+1.15.8 (2021-07-21)
-+-------------------
-+* Update maintainers (`#272 <https://github.com/ros/ros/issues/272>`_)
-+* Contributors: Jacob Perron
-+
- 1.15.7 (2020-09-28)
- -------------------
- 
-diff -uri src/ros/roslang/package.xml src_build_success/ros/roslang/package.xml
---- src/ros/roslang/package.xml	2020-09-29 06:28:39.000000000 +0900
-+++ src_build_success/ros/roslang/package.xml	2021-07-22 11:05:57.000000000 +0900
-@@ -1,15 +1,18 @@
- <package>
-   <name>roslang</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>
-     roslang is a common package that all <a href="http://www.ros.org/wiki/Client%20Libraries">ROS client libraries</a> depend on.
-     This is mainly used to find client libraries (via 'rospack depends-on1 roslang').
-   </description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url>http://ros.org/wiki/roslang</url>
-+
-   <author email="gerkey@willowgarage.com">Brian Gerkey</author>
-+  <author email="dthomas@openrobotics.org">Dirk Thomas</author>
- 
-   <buildtool_depend>catkin</buildtool_depend>
- 
-diff -uri src/ros/roslib/CHANGELOG.rst src_build_success/ros/roslib/CHANGELOG.rst
---- src/ros/roslib/CHANGELOG.rst	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/CHANGELOG.rst	2021-07-22 11:05:59.000000000 +0900
-@@ -2,6 +2,12 @@
- Changelog for package roslib
- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
- 
-+1.15.8 (2021-07-21)
-+-------------------
-+* Fix spelling (`#277 <https://github.com/ros/ros/issues/277>`_)
-+* Update maintainers (`#272 <https://github.com/ros/ros/issues/272>`_)
-+* Contributors: Jacob Perron, freddii
-+
- 1.15.7 (2020-09-28)
- -------------------
- 
-diff -uri src/ros/roslib/package.xml src_build_success/ros/roslib/package.xml
---- src/ros/roslib/package.xml	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/package.xml	2021-07-22 11:05:59.000000000 +0900
-@@ -4,20 +4,23 @@
-   schematypens="http://www.w3.org/2001/XMLSchema"?>
- <package format="3">
-   <name>roslib</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>
-     Base dependencies and support libraries for ROS.
-     roslib contains many of the common data structures and tools that are shared across ROS client library implementations.
-   </description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url type="website">http://wiki.ros.org/roslib</url>
-   <url type="bugtracker">https://github.com/ros/ros/issues</url>
-   <url type="repository">https://github.com/ros/ros</url>
-+
-   <author email="kwc@willowgarage.com">Ken Conley</author>
--  <author email="mquigley@cs.stanford.edu">Morgan Quigley</author>
-   <author email="jfaust@willowgarage.com">Josh Faust</author>
-+  <author email="mquigley@cs.stanford.edu">Morgan Quigley</author>
-+  <author email="dthomas@openrobotics.org">Dirk Thomas</author>
- 
-   <depend>rospack</depend>
- 
-diff -uri src/ros/roslib/src/roslib/manifest.py src_build_success/ros/roslib/src/roslib/manifest.py
---- src/ros/roslib/src/roslib/manifest.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/manifest.py	2021-07-22 11:05:59.000000000 +0900
-@@ -36,7 +36,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. rospkg).  These
-+here have been superseded by other libraries (e.g. rospkg).  These
- routines will likely be *deleted* in future releases.
- """
- 
-diff -uri src/ros/roslib/src/roslib/msgs.py src_build_success/ros/roslib/src/roslib/msgs.py
---- src/ros/roslib/src/roslib/msgs.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/msgs.py	2021-07-22 11:05:59.000000000 +0900
-@@ -37,7 +37,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. genmsg).  These
-+here have been superseded by other libraries (e.g. genmsg).  These
- routines will likely be *deleted* in future releases.
- """
- 
-@@ -166,7 +166,7 @@
-     base = base_msg_type(x)
-     if not roslib.names.is_legal_resource_name(base):
-         return False
--    # parse array indicies
-+    # parse array indices
-     x = x[len(base):]
-     state = 0
-     for c in x:
-@@ -339,7 +339,7 @@
- 
-     def has_header(self):
-         """
--        @return: True if msg decription contains a 'Header header'
-+        @return: True if msg description contains a 'Header header'
-         declaration at the beginning
-         @rtype: bool
-         """
-diff -uri src/ros/roslib/src/roslib/names.py src_build_success/ros/roslib/src/roslib/names.py
---- src/ros/roslib/src/roslib/names.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/names.py	2021-07-22 11:05:59.000000000 +0900
-@@ -34,7 +34,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. genmsg).  These
-+here have been superseded by other libraries (e.g. genmsg).  These
- routines will likely be *deleted* in future releases.
- """
- 
-diff -uri src/ros/roslib/src/roslib/network.py src_build_success/ros/roslib/src/roslib/network.py
---- src/ros/roslib/src/roslib/network.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/network.py	2021-07-22 11:05:59.000000000 +0900
-@@ -34,7 +34,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. rosgraph).  These
-+here have been superseded by other libraries (e.g. rosgraph).  These
- routines will likely be *deleted* in future releases.
- """
- 
-@@ -136,7 +136,7 @@
- 
- def get_local_address():
-     """
--    @return: default local IP address (e.g. eth0). May be overriden by ROS_IP/ROS_HOSTNAME/__ip/__hostname
-+    @return: default local IP address (e.g. eth0). May be overridden by ROS_IP/ROS_HOSTNAME/__ip/__hostname
-     @rtype: str
-     """
-     override = get_address_override()
-diff -uri src/ros/roslib/src/roslib/packages.py src_build_success/ros/roslib/src/roslib/packages.py
---- src/ros/roslib/src/roslib/packages.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/packages.py	2021-07-22 11:05:59.000000000 +0900
-@@ -35,7 +35,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. rospkg).  These
-+here have been superseded by other libraries (e.g. rospkg).  These
- routines will likely be *deleted* in future releases.
- """
- 
-diff -uri src/ros/roslib/src/roslib/resources.py src_build_success/ros/roslib/src/roslib/resources.py
---- src/ros/roslib/src/roslib/resources.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/resources.py	2021-07-22 11:05:59.000000000 +0900
-@@ -33,7 +33,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. rospkg).  These
-+here have been superseded by other libraries (e.g. rospkg).  These
- routines will likely be *deleted* in future releases.
- """
- 
-diff -uri src/ros/roslib/src/roslib/rosenv.py src_build_success/ros/roslib/src/roslib/rosenv.py
---- src/ros/roslib/src/roslib/rosenv.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/rosenv.py	2021-07-22 11:05:59.000000000 +0900
-@@ -34,7 +34,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. rospkg).  These
-+here have been superseded by other libraries (e.g. rospkg).  These
- routines will likely be *deleted* in future releases.
- """
- 
-diff -uri src/ros/roslib/src/roslib/rospack.py src_build_success/ros/roslib/src/roslib/rospack.py
---- src/ros/roslib/src/roslib/rospack.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/rospack.py	2021-07-22 11:05:59.000000000 +0900
-@@ -35,7 +35,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. rospkg).  These
-+here have been superseded by other libraries (e.g. rospkg).  These
- routines will likely be *deleted* in future releases.
- """
- 
-diff -uri src/ros/roslib/src/roslib/scriptutil.py src_build_success/ros/roslib/src/roslib/scriptutil.py
---- src/ros/roslib/src/roslib/scriptutil.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/scriptutil.py	2021-07-22 11:05:59.000000000 +0900
-@@ -35,7 +35,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. rospkg).  These
-+here have been superseded by other libraries (e.g. rospkg).  These
- routines will likely be *deleted* in future releases.
- """
- 
-@@ -50,7 +50,7 @@
- 
- def deprecated(func):
-     """This is a decorator which can be used to mark functions
--    as deprecated. It will result in a warning being emmitted
-+    as deprecated. It will result in a warning being emitted
-     when the function is used."""
-     def newFunc(*args, **kwargs):
-         warnings.warn('Call to deprecated function %s.' % func.__name__,
-diff -uri src/ros/roslib/src/roslib/stack_manifest.py src_build_success/ros/roslib/src/roslib/stack_manifest.py
---- src/ros/roslib/src/roslib/stack_manifest.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/stack_manifest.py	2021-07-22 11:05:59.000000000 +0900
-@@ -36,7 +36,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. rospkg).  These
-+here have been superseded by other libraries (e.g. rospkg).  These
- routines will likely be *deleted* in future releases.
- """
- 
-diff -uri src/ros/roslib/src/roslib/stacks.py src_build_success/ros/roslib/src/roslib/stacks.py
---- src/ros/roslib/src/roslib/stacks.py	2020-09-29 06:28:29.000000000 +0900
-+++ src_build_success/ros/roslib/src/roslib/stacks.py	2021-07-22 11:05:59.000000000 +0900
-@@ -35,7 +35,7 @@
- 
- """
- Warning: do not use this library.  It is unstable and most of the routines
--here have been superceded by other libraries (e.g. rospkg).  These
-+here have been superseded by other libraries (e.g. rospkg).  These
- routines will likely be *deleted* in future releases.
- """
- 
-diff -uri src/ros/rosmake/CHANGELOG.rst src_build_success/ros/rosmake/CHANGELOG.rst
---- src/ros/rosmake/CHANGELOG.rst	2020-09-29 06:28:55.000000000 +0900
-+++ src_build_success/ros/rosmake/CHANGELOG.rst	2021-07-22 11:06:10.000000000 +0900
-@@ -2,6 +2,12 @@
- Changelog for package rosmake
- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
- 
-+1.15.8 (2021-07-21)
-+-------------------
-+* Fix spelling (`#277 <https://github.com/ros/ros/issues/277>`_)
-+* Update maintainers (`#272 <https://github.com/ros/ros/issues/272>`_)
-+* Contributors: Jacob Perron, freddii
-+
- 1.15.7 (2020-09-28)
- -------------------
- 
-diff -uri src/ros/rosmake/package.xml src_build_success/ros/rosmake/package.xml
---- src/ros/rosmake/package.xml	2020-09-29 06:28:55.000000000 +0900
-+++ src_build_success/ros/rosmake/package.xml	2021-07-22 11:06:10.000000000 +0900
-@@ -4,18 +4,21 @@
-   schematypens="http://www.w3.org/2001/XMLSchema"?>
- <package format="3">
-   <name>rosmake</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>
-      rosmake is a ros dependency aware build tool which can be used to
-      build all dependencies in the correct order.
-   </description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url type="website">http://wiki.ros.org/rosmake</url>
-   <url type="bugtracker">https://github.com/ros/ros/issues</url>
-   <url type="repository">https://github.com/ros/ros</url>
-+
-   <author email="tfoote@osrfoundation.org">Tully Foote</author>
-+  <author email="dthomas@openrobotics.org">Dirk Thomas</author>
- 
-   <buildtool_depend version_gte="0.5.68">catkin</buildtool_depend>
-   <buildtool_depend condition="$ROS_PYTHON_VERSION == 2">python-setuptools</buildtool_depend>
-diff -uri src/ros/rosmake/src/rosmake/parallel_build.py src_build_success/ros/rosmake/src/rosmake/parallel_build.py
---- src/ros/rosmake/src/rosmake/parallel_build.py	2020-09-29 06:28:55.000000000 +0900
-+++ src_build_success/ros/rosmake/src/rosmake/parallel_build.py	2021-07-22 11:06:10.000000000 +0900
-@@ -76,7 +76,7 @@
- # TODO: may no longer need this now that we've ported to rospkg
- class DependencyTracker:
-     """Track dependencies between packages.  This is basically a
--    caching way to call rospkg. It also will allow you to specifiy a
-+    caching way to call rospkg. It also will allow you to specify a
-     range of packages over which to track dependencies.  This is useful
-     if you are only building a subset of the tree. For example with the
-     --specified-only option."""
-diff -uri src/ros/rosunit/CHANGELOG.rst src_build_success/ros/rosunit/CHANGELOG.rst
---- src/ros/rosunit/CHANGELOG.rst	2020-09-29 06:28:45.000000000 +0900
-+++ src_build_success/ros/rosunit/CHANGELOG.rst	2021-07-22 11:06:05.000000000 +0900
-@@ -2,6 +2,13 @@
- Changelog for package rosunit
- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
- 
-+1.15.8 (2021-07-21)
-+-------------------
-+* Gracefully handle missing time attribute in testcase XML element (`#283 <https://github.com/ros/ros/issues/283>`_)
-+* Fix spelling (`#277 <https://github.com/ros/ros/issues/277>`_)
-+* Update maintainers (`#272 <https://github.com/ros/ros/issues/272>`_)
-+* Contributors: Jacob Perron, Romain Reignier, freddii
-+
- 1.15.7 (2020-09-28)
- -------------------
- 
-diff -uri src/ros/rosunit/package.xml src_build_success/ros/rosunit/package.xml
---- src/ros/rosunit/package.xml	2020-09-29 06:28:45.000000000 +0900
-+++ src_build_success/ros/rosunit/package.xml	2021-07-22 11:06:05.000000000 +0900
-@@ -4,17 +4,20 @@
-   schematypens="http://www.w3.org/2001/XMLSchema"?>
- <package format="3">
-   <name>rosunit</name>
--  <version>1.15.7</version>
-+  <version>1.15.8</version>
-   <description>
-      Unit-testing package for ROS. This is a lower-level library for rostest and handles unit tests, whereas rostest handles integration tests.
-   </description>
--  <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
-+  <maintainer email="michel@ekumenlabs.com">Michel Hidalgo</maintainer>
-+  <maintainer email="jacob@openrobotics.org">Jacob Perron</maintainer>
-   <license>BSD</license>
- 
-   <url type="website">http://wiki.ros.org/rosunit</url>
-   <url type="bugtracker">https://github.com/ros/ros/issues</url>
-   <url type="repository">https://github.com/ros/ros</url>
-+
-   <author>Ken Conley</author>
-+  <author email="dthomas@openrobotics.org">Dirk Thomas</author>
- 
-   <buildtool_depend version_gte="0.5.78">catkin</buildtool_depend>
-   <buildtool_depend condition="$ROS_PYTHON_VERSION == 2">python-setuptools</buildtool_depend>
-diff -uri src/ros/rosunit/src/rosunit/baretest.py src_build_success/ros/rosunit/src/rosunit/baretest.py
---- src/ros/rosunit/src/rosunit/baretest.py	2020-09-29 06:28:45.000000000 +0900
-+++ src_build_success/ros/rosunit/src/rosunit/baretest.py	2021-07-22 11:06:05.000000000 +0900
-@@ -151,7 +151,7 @@
-             success = process.start()
-             self.assert_(success, 'test failed to start')
- 
--            # poll until test terminates or alloted time exceed
-+            # poll until test terminates or allotted time exceed
-             timeout_t = time.time() + self.time_limit
-             try:
-                 while process.is_alive():
-diff -uri src/ros/rosunit/src/rosunit/junitxml.py src_build_success/ros/rosunit/src/rosunit/junitxml.py
---- src/ros/rosunit/src/rosunit/junitxml.py	2020-09-29 06:28:45.000000000 +0900
-+++ src_build_success/ros/rosunit/src/rosunit/junitxml.py	2021-07-22 11:06:05.000000000 +0900
-@@ -324,7 +324,10 @@
-             elif not classname.startswith(result.name):
-                 classname = '%s.%s' % (result.name, classname)
- 
--            time = float(node.getAttribute('time')) or 0.0
-+            try:
-+                time = float(node.getAttribute('time'))
-+            except ValueError:
-+                time = 0.0
-             tc_result = TestCaseResult('%s/%s' % (test_suite_name, name))
-             tc_result.classname = classname
-             tc_result.time = time
-Only in src_build_success/ros-drivers/wge100_driver/wge100_camera/cfg: __pycache__
-Only in src/ros-perception: ar_track_alvar
 diff -uri src/ros-perception/camera_info_manager_py/package.xml src_build_success/ros-perception/camera_info_manager_py/package.xml
 --- src/ros-perception/camera_info_manager_py/package.xml	2021-08-18 16:26:43.937043952 +0900
 +++ src_build_success/ros-perception/camera_info_manager_py/package.xml	2021-08-16 23:19:39.638671105 +0900
@@ -1417,9 +435,6 @@ diff -uri src/ros-perception/camera_info_manager_py/package.xml src_build_succes
    <run_depend>rospy</run_depend>
    <run_depend>sensor_msgs</run_depend>
  
-Only in src_build_success/ros-perception/opencv_apps/test: face_data
-Only in src_build_success/ros-perception/opencv_apps/test: face_detector_withface_test_diamondback.bag
-Only in src_build_success/ros-perception/opencv_apps/test: vslam_tutorial.bag
 diff -uri src/ros-planning/moveit/moveit_ros/planning/planning_components_tools/CMakeLists.txt src_build_success/ros-planning/moveit/moveit_ros/planning/planning_components_tools/CMakeLists.txt
 --- src/ros-planning/moveit/moveit_ros/planning/planning_components_tools/CMakeLists.txt	2021-08-18 16:27:28.631267016 +0900
 +++ src_build_success/ros-planning/moveit/moveit_ros/planning/planning_components_tools/CMakeLists.txt	2021-08-17 14:56:54.538170737 +0900
@@ -1432,106 +447,65 @@ diff -uri src/ros-planning/moveit/moveit_ros/planning/planning_components_tools/
  endif()
  
  add_executable(moveit_kinematics_speed_and_validity_evaluator src/kinematics_speed_and_validity_evaluator.cpp)
-Only in src_build_success/sot/eigenpy/.travis: .gnupg
-Only in src_build_success/sot/eigenpy/.travis: COPYING
-Only in src_build_success/sot/eigenpy/.travis: README.md
-Only in src_build_success/sot/eigenpy/.travis: after_failure
-Only in src_build_success/sot/eigenpy/.travis: after_success
-Only in src_build_success/sot/eigenpy/.travis: appveyor.yml.in
-Only in src_build_success/sot/eigenpy/.travis: before_install
-Only in src_build_success/sot/eigenpy/.travis: build
-Only in src_build_success/sot/eigenpy/.travis: common.sh
-Only in src_build_success/sot/eigenpy/.travis: dependencies
-Only in src_build_success/sot/eigenpy/.travis: functions.ps1
-Only in src_build_success/sot/eigenpy/.travis: gitlab-ci.yml.in
-Only in src_build_success/sot/eigenpy/.travis: pbuilderrc
-Only in src_build_success/sot/eigenpy/.travis: run
-Only in src_build_success/sot/eigenpy/.travis: travis.yml.in
-Only in src_build_success/sot/eigenpy/cmake: .clang-format
-Only in src_build_success/sot/eigenpy/cmake: .docs
-Only in src_build_success/sot/eigenpy/cmake: .github
-Only in src_build_success/sot/eigenpy/cmake: .gitignore
-Only in src_build_success/sot/eigenpy/cmake: Config.cmake.in
-Only in src_build_success/sot/eigenpy/cmake: GNUInstallDirs.cmake
-Only in src_build_success/sot/eigenpy/cmake: LICENSE
-Only in src_build_success/sot/eigenpy/cmake: README.md
-Only in src_build_success/sot/eigenpy/cmake: _unittests
-Only in src_build_success/sot/eigenpy/cmake: announce-gen
-Only in src_build_success/sot/eigenpy/cmake: apple.cmake
-Only in src_build_success/sot/eigenpy/cmake: base.cmake
-Only in src_build_success/sot/eigenpy/cmake: boost
-Only in src_build_success/sot/eigenpy/cmake: boost.cmake
-Only in src_build_success/sot/eigenpy/cmake: bootstrap
-Only in src_build_success/sot/eigenpy/cmake: catkin.cmake
-Only in src_build_success/sot/eigenpy/cmake: cmake_reinstall.cmake.in
-Only in src_build_success/sot/eigenpy/cmake: cmake_uninstall.cmake.in
-Only in src_build_success/sot/eigenpy/cmake: compile.py
-Only in src_build_success/sot/eigenpy/cmake: compiler.cmake
-Only in src_build_success/sot/eigenpy/cmake: componentConfig.cmake.in
-Only in src_build_success/sot/eigenpy/cmake: config.h.cmake
-Only in src_build_success/sot/eigenpy/cmake: config.hh.cmake
-Only in src_build_success/sot/eigenpy/cmake: cpack.cmake
-Only in src_build_success/sot/eigenpy/cmake: createshexe.cmake
-Only in src_build_success/sot/eigenpy/cmake: cxx-standard.cmake
-Only in src_build_success/sot/eigenpy/cmake: cxx11.cmake
-Only in src_build_success/sot/eigenpy/cmake: cython
-Only in src_build_success/sot/eigenpy/cmake: debian.cmake
-Only in src_build_success/sot/eigenpy/cmake: deprecated.hh.cmake
-Only in src_build_success/sot/eigenpy/cmake: dist.cmake
-Only in src_build_success/sot/eigenpy/cmake: distcheck.cmake
-Only in src_build_success/sot/eigenpy/cmake: doxygen
-Only in src_build_success/sot/eigenpy/cmake: doxygen.cmake
-Only in src_build_success/sot/eigenpy/cmake: dynamic_graph
-Only in src_build_success/sot/eigenpy/cmake: eigen.cmake
-Only in src_build_success/sot/eigenpy/cmake: filefilter.txt
-Only in src_build_success/sot/eigenpy/cmake: find-external
-Only in src_build_success/sot/eigenpy/cmake: fix-license.sh
-Only in src_build_success/sot/eigenpy/cmake: geometric-tools.cmake
-Only in src_build_success/sot/eigenpy/cmake: git-archive-all.py
-Only in src_build_success/sot/eigenpy/cmake: git-archive-all.sh
-Only in src_build_success/sot/eigenpy/cmake: github
-Only in src_build_success/sot/eigenpy/cmake: gitlog-to-changelog
-Only in src_build_success/sot/eigenpy/cmake: gtest
-Only in src_build_success/sot/eigenpy/cmake: gtest.cmake
-Only in src_build_success/sot/eigenpy/cmake: header.cmake
-Only in src_build_success/sot/eigenpy/cmake: hpp
-Only in src_build_success/sot/eigenpy/cmake: hpp.cmake
-Only in src_build_success/sot/eigenpy/cmake: ide.cmake
-Only in src_build_success/sot/eigenpy/cmake: idl.cmake
-Only in src_build_success/sot/eigenpy/cmake: idlrtc.cmake
-Only in src_build_success/sot/eigenpy/cmake: image
-Only in src_build_success/sot/eigenpy/cmake: install-data.cmake
-Only in src_build_success/sot/eigenpy/cmake: kineo.cmake
-Only in src_build_success/sot/eigenpy/cmake: lapack.cmake
-Only in src_build_success/sot/eigenpy/cmake: logging.cmake
-Only in src_build_success/sot/eigenpy/cmake: man.cmake
-Only in src_build_success/sot/eigenpy/cmake: metapodfromurdf.cmake
-Only in src_build_success/sot/eigenpy/cmake: msvc-specific.cmake
-Only in src_build_success/sot/eigenpy/cmake: msvc.vcxproj.user.in
-Only in src_build_success/sot/eigenpy/cmake: openhrp.cmake
-Only in src_build_success/sot/eigenpy/cmake: openhrpcontroller.cmake
-Only in src_build_success/sot/eigenpy/cmake: openrtm.cmake
-Only in src_build_success/sot/eigenpy/cmake: oscheck.cmake
-Only in src_build_success/sot/eigenpy/cmake: package-config.cmake
-Only in src_build_success/sot/eigenpy/cmake: pkg-config.cmake
-Only in src_build_success/sot/eigenpy/cmake: pkg-config.pc.cmake
-Only in src_build_success/sot/eigenpy/cmake: portability.cmake
-Only in src_build_success/sot/eigenpy/cmake: post-project.cmake
-Only in src_build_success/sot/eigenpy/cmake: pthread.cmake
-Only in src_build_success/sot/eigenpy/cmake: python
-Only in src_build_success/sot/eigenpy/cmake: python.cmake
-Only in src_build_success/sot/eigenpy/cmake: qhull.cmake
-Only in src_build_success/sot/eigenpy/cmake: release.cmake
-Only in src_build_success/sot/eigenpy/cmake: ros.cmake
-Only in src_build_success/sot/eigenpy/cmake: shared-library.cmake
-Only in src_build_success/sot/eigenpy/cmake: sphinx
-Only in src_build_success/sot/eigenpy/cmake: sphinx.cmake
-Only in src_build_success/sot/eigenpy/cmake: swig.cmake
-Only in src_build_success/sot/eigenpy/cmake: test.cmake
-Only in src_build_success/sot/eigenpy/cmake: uninstall.cmake
-Only in src_build_success/sot/eigenpy/cmake: version-script-test.lds
-Only in src_build_success/sot/eigenpy/cmake: version-script.cmake
-Only in src_build_success/sot/eigenpy/cmake: version.cmake
-Only in src_build_success/sot/eigenpy/cmake: warning.hh.cmake
-Only in src_build_success/sot/eigenpy/cmake: xacro.cmake
-Only in src_build_success/stage: config.h
+diff -uri src/jsk-ros-pkg/jsk_roseus/euslisp/CMakeLists.txt src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/CMakeLists.txt
+--- src/jsk-ros-pkg/jsk_roseus/euslisp/CMakeLists.txt	2021-08-18 16:27:28.631267016 +0900
++++ src_build_success/jsk-ros-pkg/jsk_roseus/euslisp/CMakeLists.txt	2021-08-17 14:56:54.538170737 +0900
+@@ -98,7 +98,6 @@
+ file(GLOB catkin_install_files \$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/*.py \$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/*setup.* \$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/env.* \$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/.ros* \$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/.catkin*)
+ foreach(file \${catkin_install_files})
+   message(\"Removing: \${file}\")
+-  file(REMOVE \${file})
+ endforeach()
+ ")
+ endif()
+diff -uri src/jsk-ros-pkg/jsk_roseus/jskeus/CMakeLists.txt src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/CMakeLists.txt
+--- src/jsk-ros-pkg/jsk_roseus/jskeus/CMakeLists.txt	2021-08-18 16:27:28.631267016 +0900
++++ src_build_success/jsk-ros-pkg/jsk_roseus/jskeus/CMakeLists.txt	2021-08-17 14:56:54.538170737 +0900
+@@ -77,7 +77,6 @@
+ file(GLOB catkin_install_files \$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/*.py \$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/setup.* \$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/env.* \$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/.ros* \$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/.catkin*)
+ foreach(file \${catkin_install_files})
+   message(\"Removing: \${file}\")
+-  file(REMOVE \${file})
+ endforeach()
+ ")
+ endif()
+diff --git src/jsk-ros-pkg/jsk_recognition/jsk_perception/CMakeLists.txt src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/CMakeLists.txt 
+--- src/jsk-ros-pkg/jsk_recognition/jsk_perception/CMakeLists.txt 	2021-08-18 16:27:28.631267016 +0900
++++ src_build_success/jsk-ros-pkg/jsk_recognition/jsk_perception/CMakeLists.txt	2021-08-17 14:56:54.538170737 +0900
+@@ -359,16 +359,16 @@ add_custom_command(
+  DEPENDS ${PROJECT_SOURCE_DIR}/euslisp/eusmodel_template_gen.l
+  COMMAND ROS_PACKAGE_PATH=${PROJECT_SOURCE_DIR}:$ENV{ROS_PACKAGE_PATH} roseus ${PROJECT_SOURCE_DIR}/euslisp/eusmodel_template_gen.l
+  WORKING_DIRECTORY ${PROJECT_SOURCE_DIR})
+-add_custom_command(
+- OUTPUT  ${PROJECT_SOURCE_DIR}/sample/rimokon-pose.launch ${PROJECT_SOURCE_DIR}/sample/milktea-box.launch
+- DEPENDS ${PROJECT_SOURCE_DIR}/sample/pose_detector_auto_gen_sample.l
+- COMMAND ROS_PACKAGE_PATH=${PROJECT_SOURCE_DIR}:$ENV{ROS_PACKAGE_PATH} roseus ./pose_detector_auto_gen_sample.l
+- WORKING_DIRECTORY ${PROJECT_SOURCE_DIR}/sample)
+-
+-add_custom_target(eusmodel_template ALL DEPENDS
+-  ${PROJECT_SOURCE_DIR}/sample/rimokon-pose.launch ${PROJECT_SOURCE_DIR}/sample/milktea-box.launch
+-  ${PROJECT_SOURCE_DIR}/launch/eusmodel_detection_elevator-panels-eng8.launch
+-  ${PROJECT_SOURCE_DIR}/launch/eusmodel_detection_elevator-panels-eng2.launch)
++#add_custom_command(
++# OUTPUT  ${PROJECT_SOURCE_DIR}/sample/rimokon-pose.launch ${PROJECT_SOURCE_DIR}/sample/milktea-box.launch
++# DEPENDS ${PROJECT_SOURCE_DIR}/sample/pose_detector_auto_gen_sample.l
++# COMMAND ROS_PACKAGE_PATH=${PROJECT_SOURCE_DIR}:$ENV{ROS_PACKAGE_PATH} roseus ./pose_detector_auto_gen_sample.l
++# WORKING_DIRECTORY ${PROJECT_SOURCE_DIR}/sample)
++
++#add_custom_target(eusmodel_template ALL DEPENDS
++#  ${PROJECT_SOURCE_DIR}/sample/rimokon-pose.launch ${PROJECT_SOURCE_DIR}/sample/milktea-box.launch
++#  ${PROJECT_SOURCE_DIR}/launch/eusmodel_detection_elevator-panels-eng8.launch
++#  ${PROJECT_SOURCE_DIR}/launch/eusmodel_detection_elevator-panels-eng2.launch)
+
+ # install only template/ direcotry exists, because this is auto-generated directory
+-install(DIRECTORY template
+-  DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}
+-  USE_SOURCE_PERMISSIONS
+-  )
++# install(DIRECTORY template
++#   DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}
++#   USE_SOURCE_PERMISSIONS
++#   )
+
+ else(roseus_FOUND)
+   message(WARNING "could not find 'roseus' so skip eusmodel_template_gen.l and pose_detector_auto_gen_sample.l")
